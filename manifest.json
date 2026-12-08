@@ -1,0 +1,17 @@
+{
+  "name": "Examen MTC – Práctica A-IIB",
+  "short_name": "Examen A-IIB",
+  "description": "Práctica del examen de reglas de tránsito del MTC, licencia A-IIB. Sin anuncios, funciona sin internet.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "es-PE",
+  "background_color": "#F8FAFC",
+  "theme_color": "#1D4ED8",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
